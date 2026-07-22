@@ -15,7 +15,7 @@ Dále je potřeba mít nainstalované `ffmpeg` a [openai-whisper](https://github
 ## Použití
 
 1. Nahrávky hoď do `./input/`.
-2. Spusť `./process.sh`.
+2. Spusť `./run.sh`.
 
 Skript pro každý soubor:
 
@@ -34,7 +34,7 @@ Když soubor nemá tři audio stopy, vytvoří se jen mp3 a přepisy se přesko�
 Model a jazyk whisperu jdou přepsat proměnnými prostředí:
 
 ```bash
-WHISPER_MODEL=turbo WHISPER_LANG=cs ./process.sh
+WHISPER_MODEL=turbo WHISPER_LANG=cs ./run.sh
 ```
 
 Výchozí je `large-v3` (nejpřesnější, potřebuje ~10 GB VRAM a je pomalý — hodinová schůzka může trvat desítky minut). Když nestačí paměť GPU, použij `turbo` — je skoro stejně přesný a výrazně rychlejší. Při prvním běhu si whisper model stáhne (~3 GB pro large-v3).
