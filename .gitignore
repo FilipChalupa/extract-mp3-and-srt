@@ -3,7 +3,6 @@ input/*
 processing/*
 output/*
 !input/.gitkeep
-!processing/.gitkeep
 !processing/done/
 processing/done/*
 !processing/done/.gitkeep
