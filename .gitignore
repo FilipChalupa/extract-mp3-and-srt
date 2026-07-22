@@ -1,0 +1,10 @@
+# Nahrávky a výstupy se necommitují, jen struktura složek
+input/*
+processing/*
+output/*
+!input/.gitkeep
+!processing/.gitkeep
+!processing/done/
+processing/done/*
+!processing/done/.gitkeep
+!output/.gitkeep
